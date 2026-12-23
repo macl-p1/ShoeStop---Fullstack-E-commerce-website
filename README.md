@@ -1,4 +1,4 @@
-# ShoeStore - E-commerce Platform
+# ShoeStop - E-commerce Platform
 
 A complete e-commerce website for selling shoes, built with React frontend and Spring Boot backend, featuring a Nike-style design and user experience.
 
@@ -46,7 +46,7 @@ A complete e-commerce website for selling shoes, built with React frontend and S
 ## Project Structure
 
 ```
-shoestore/
+ShoeStop---Fullstack-E-commerce-website/
 ├── backend/                 # Spring Boot backend
 │   ├── src/main/java/com/shoestore/
 │   │   ├── controller/      # REST controllers
@@ -86,8 +86,8 @@ shoestore/
 #### Backend Setup
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd shoestore
+   git clone https://github.com/macl-p1/ShoeStop---Fullstack-E-commerce-website
+   cd ShoeStop---Fullstack-E-commerce-website
    ```
 
 2. Set up MySQL database:
@@ -118,9 +118,9 @@ shoestore/
 
 2. Create environment file:
    ```bash
-   cp .env.example .env
+   touch .env
    ```
-   Update the environment variables with your configuration.
+   Add the frontend variables listed under [Environment Variables](#environment-variables).
 
 3. Run the frontend:
    ```bash
@@ -233,7 +233,7 @@ This will start:
 
 ### Docker Deployment
 ```bash
-docker-compose -f docker-compose.prod.yml up -d
+docker-compose up -d
 ```
 
 ## Security Features
@@ -256,11 +256,11 @@ docker-compose -f docker-compose.prod.yml up -d
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+MIT
 
 ## Support
 
-For support, email support@shoestore.com or create an issue in the repository.
+For questions, open an issue in this repository.
 
 ## Acknowledgments
 
